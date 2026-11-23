@@ -1,0 +1,20 @@
+// Bootstrap
+@import "bootstrap/scss/bootstrap";
+// Bootstrap Icons
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+// ===== CSS tambahan Tugas 2 (halaman profil statis) =====
+.hero-tugas2 {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: #fff;
+    padding: 4rem 0;
+}
+
+.card-skill {
+    transition: transform .2s ease, box-shadow .2s ease;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    }
+}
